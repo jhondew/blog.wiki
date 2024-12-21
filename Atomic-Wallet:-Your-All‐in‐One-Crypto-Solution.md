@@ -90,7 +90,7 @@ Atomic Wallet’s code is open source, allowing the global crypto community to r
 
 While Atomic Wallet takes robust security measures, users should also follow best practices to enhance their safety:
 
-•### 	Use Strong Passwords: Create a strong and unique password for your wallet.
+### •	Use Strong Passwords: Create a strong and unique password for your wallet.
 ### •	Enable Two-Factor Authentication (2FA): Though Atomic Wallet lacks native 2FA, consider additional layers of security on your device.
 ### •	Secure Backup Phrase: Store your 12-word backup phrase offline in a secure location.
 ### •	Avoid Phishing Scams: Only download the wallet from the official website and stay vigilant against phishing attempts.
