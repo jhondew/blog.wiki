@@ -42,10 +42,14 @@ The platform offers round-the-clock customer service, ensuring that any issues u
 
 Using Atomic Wallet is straightforward. Here’s how to get started:
 
-### 1.	Download and Install: Download the app from the official website and install it on your preferred device.
-### 2.	Create a Wallet: Upon launching the app, create a new wallet by setting a secure password and saving the unique 12-word backup phrase.
-### 3.	Deposit Funds: Transfer crypto assets to your Atomic Wallet address.
-### 4.	Manage Assets: Use the wallet to send, receive, exchange, or stake supported cryptocurrencies.
+### 1.	Download and Install: 
+Download the app from the official website and install it on your preferred device.
+### 2.	Create a Wallet: 
+Upon launching the app, create a new wallet by setting a secure password and saving the unique 12-word backup phrase.
+### 3.	Deposit Funds: 
+Transfer crypto assets to your Atomic Wallet address.
+### 4.	Manage Assets: 
+Use the wallet to send, receive, exchange, or stake supported cryptocurrencies.
 
 ## Why Choose Atomic Wallet?
 
@@ -90,10 +94,14 @@ Atomic Wallet’s code is open source, allowing the global crypto community to r
 
 While Atomic Wallet takes robust security measures, users should also follow best practices to enhance their safety:
 
-### •	Use Strong Passwords: Create a strong and unique password for your wallet.
-### •	Enable Two-Factor Authentication (2FA): Though Atomic Wallet lacks native 2FA, consider additional layers of security on your device.
-### •	Secure Backup Phrase: Store your 12-word backup phrase offline in a secure location.
-### •	Avoid Phishing Scams: Only download the wallet from the official website and stay vigilant against phishing attempts.
+### •	Use Strong Passwords: 
+Create a strong and unique password for your wallet.
+### •	Enable Two-Factor Authentication (2FA): 
+Though Atomic Wallet lacks native 2FA, consider additional layers of security on your device.
+### •	Secure Backup Phrase: 
+Store your 12-word backup phrase offline in a secure location.
+### •	Avoid Phishing Scams: 
+Only download the wallet from the official website and stay vigilant against phishing attempts.
 
 ## Conclusion
 
